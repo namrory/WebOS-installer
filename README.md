@@ -75,4 +75,4 @@ APK появится в `app/build/outputs/apk/debug/`.
 
 Или отсканируйте QR-код камерой телефона либо приложением банка:
 
-<img src="assets/support-qr.png" width="220" alt="QR-код для поддержки проекта (Ozon Банк, СБП)" />
+<img src="support-qr.png" width="220" alt="QR-код для поддержки проекта (Ozon Банк, СБП)" />
